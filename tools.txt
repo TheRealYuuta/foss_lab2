@@ -1,3 +1,4 @@
 Linux - Operating System
 LibreOffice - Office Suite
 GIMP - Image Editor
+VLC Media Player - Multimedia Player
